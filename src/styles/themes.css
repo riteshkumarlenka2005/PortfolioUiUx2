@@ -1,0 +1,50 @@
+/* CSS Custom Properties for Theming */
+
+:root {
+    /* Light Theme (Default) */
+    --color-bg-primary: 255 255 255;
+    --color-bg-secondary: 250 250 250;
+    --color-bg-tertiary: 245 245 245;
+
+    --color-text-primary: 23 23 23;
+    --color-text-secondary: 82 82 82;
+    --color-text-tertiary: 115 115 115;
+
+    --color-border-primary: 229 229 229;
+    --color-border-secondary: 212 212 212;
+
+    --color-accent: 82 82 82;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+
+    /* Transitions */
+    --transition-fast: 150ms;
+    --transition-normal: 300ms;
+    --transition-slow: 500ms;
+}
+
+.dark {
+    /* Dark Theme */
+    --color-bg-primary: 0 0 0;
+    --color-bg-secondary: 10 10 10;
+    --color-bg-tertiary: 23 23 23;
+
+    --color-text-primary: 255 255 255;
+    --color-text-secondary: 212 212 212;
+    --color-text-tertiary: 163 163 163;
+
+    --color-border-primary: 38 38 38;
+    --color-border-secondary: 64 64 64;
+
+    --color-accent: 212 212 212;
+
+    /* Dark Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.6);
+}
